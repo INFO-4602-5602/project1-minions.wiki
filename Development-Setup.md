@@ -34,4 +34,11 @@ conda install --yes --file requirements.txt
 
 4. You can run the server by running the *app.py* file. On IntelliJ, to run a python application you can follow the instructions specified [here](https://www.jetbrains.com/help/pycharm/2016.3/creating-and-running-your-first-python-project.html). 
 
-##Tutorials:
+## Tutorials:
+
+### Flask, SqlAlchemy and Marshmallow:
+A very detailed introduction to flask tutorial can be found [here](http://flask.pocoo.org/docs/0.12/tutorial/). Note that the tutorial uses an *SQLite database* without an [ORM](https://www.wikiwand.com/en/Object-relational_mapping) framework. We will, however, use flask with an ORM framework for python called as SQL-Alchemy. To support our ORM framework will also use a marshaling/de-marshaling library called marshmallow. Given below are some very nice tutorials for flask, flask-sqlalchemy and marshmallow:
+
+1. http://www.tutorialspoint.com/flask/
+2. https://www.tutorialspoint.com/flask/flask_sqlalchemy.htm
+3. https://www3.ntu.edu.sg/home/ehchua/programming/webprogramming/Python3_Flask.html (this tutorial uses a different IDE, but it is really good in terms of the concepts portrayed)
