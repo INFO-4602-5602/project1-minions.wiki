@@ -32,4 +32,6 @@ try:
 conda install --yes --file requirements.txt
 ~~~
 
-4. 
+4. You can run the server by running the *app.py* file. On IntelliJ, to run a python application you can follow the instructions specified [here](https://www.jetbrains.com/help/pycharm/2016.3/creating-and-running-your-first-python-project.html). 
+
+##Tutorials:
