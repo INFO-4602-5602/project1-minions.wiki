@@ -11,7 +11,7 @@ It is highly recommended to use a data science framework like [anaconda](https:/
 Please follow this [link](https://www.mysql.com/downloads/) to install MySql on your machine. We use MySql as our backend database. 
 
 This project uses the **flask** micro web development framework. You can read about flask [here](http://flask.pocoo.org/).  
-When we set up flask a project, there is a lot of [boilerplate code](https://www.wikiwand.com/en/Boilerplate_code) involved. So to save time, we use an existing implementation and build on top of it. For your reference, the boilerplate flask application, we use for this project can be found (here)[https://github.com/mjhea0/flask-boilerplate]. 
+When we set up flask a project, there is a lot of [boilerplate code](https://www.wikiwand.com/en/Boilerplate_code) involved. So to save time, we use an existing implementation and build on top of it. For your reference, the boilerplate flask application, we use for this project can be found [here](https://github.com/mjhea0/flask-boilerplate).
 
 You can find all other requirements for the project under [requirements.txt](https://github.com/INFO-4602-5602/project1-minions/blob/master/requirements.txt).
 
